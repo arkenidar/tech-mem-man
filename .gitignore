@@ -1,0 +1,9 @@
+# Binari compilati (rigenerabili dai sorgenti)
+/handle
+/compact
+/id-alloc
+/stale
+
+# Artefatti di build
+*.o
+*.exe
